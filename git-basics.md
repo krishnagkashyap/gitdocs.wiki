@@ -15,6 +15,7 @@ user.email=krishnagkashyap@gmail.com
 	email = krishnagkashyap@gmail.com
 
 **System**
+
 [apachemain@apache ~]$ sudo git config --system system.name "Git Repo Server 1"
 [apachemain@apache ~]$ cat /etc/gitconfig 
 [system]
